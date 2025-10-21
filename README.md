@@ -1,4 +1,7 @@
-# 🏠 Real Estate Data Viewer (Python Version)
+# 🏠 Real Estate Data Viewer 
+
+<img width="1917" height="1022" alt="image" src="https://github.com/user-attachments/assets/6ac441b0-f8f4-4bf8-82f2-9e98b591b06e" />
+
 
 ## 📖 Deskripsi Proyek
 
