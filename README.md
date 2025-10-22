@@ -79,29 +79,6 @@ python real_estate_viewer.py
 
 ---
 
-## 🌈 Rencana Pengembangan (Versi Lanjutan)
-
-Beberapa ide untuk memperkaya aplikasi:
-
-* 🌙 **Dark Mode Toggle**
-* 📊 **Grafik Statistik Harga per Kota (Matplotlib)**
-* ⚡ **Filter Range Harga (Slider Interaktif)**
-* 🧭 **Auto Load File Terakhir**
-* 💬 **Tooltip & Status Bar untuk info cepat**
-
----
-
-## 👨‍💻 Teknologi yang Digunakan
-
-| Komponen        | Deskripsi                          |
-| --------------- | ---------------------------------- |
-| **Python 3**    | Bahasa utama                       |
-| **Tkinter**     | GUI Framework                      |
-| **CSV Module**  | Untuk membaca dan menulis file CSV |
-| **ttk.Style()** | Untuk mempercantik tampilan tabel  |
-
----
-
 ---
 
 Kamu mau aku tambahkan **bagian dokumentasi screenshot + flowchart UI** juga biar README-nya bisa kamu pakai buat laporan proyek (bukan cuma GitHub)?
